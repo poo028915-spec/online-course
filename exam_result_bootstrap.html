@@ -1,0 +1,1 @@
+<!doctype html><html><body>{% if passed %}<h1>Congratulations!</h1><p>You passed the exam.</p>{% else %}<h1>Try again</h1>{% endif %}<p>Score: {{ score }}/{{ total }} ({{ percent|floatformat:1 }}%)</p>{% for result in results %}<p>{{ result.question.question_text }} — {% if result.correct %}Correct{% else %}Incorrect{% endif %}</p>{% endfor %}</body></html>
