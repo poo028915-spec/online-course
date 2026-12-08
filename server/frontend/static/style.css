@@ -65,3 +65,11 @@ footer {
     color: white;
     padding: 15px;
 }
+nav a {
+    margin: 0 15px;
+}
+
+nav a.active {
+    color: #ffd700;
+    font-weight: bold;
+}
